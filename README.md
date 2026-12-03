@@ -183,7 +183,7 @@ MAF의 원활한 구동을 위해서는 특정 버전의 패키지들이 필요�
     - Fair Dimension Filtering
          - Filter_model.th [📚 model](https://drive.google.com/file/d/1hVqq23fLlC2T8GPbpPTSQT15I3l-52fO/view?usp=drive_link)
          - baseline.th [📚 model](https://drive.google.com/file/d/1qO9FWVOJpIvQKUEA_2BVQr66hodsXKvQ/view?usp=drive_link)
-    - DEEMC [📚 model]()
+    - DEEMC [📚 (λ_dee=0.5 model](https://github.com/thdwpfl/dee-mc/releases/download/maf-checkpoints-20261202/DEE-MC-fair-lambda0.5.zip), [📚 (λ_dee=0 model](https://github.com/thdwpfl/dee-mc/releases/download/maf-checkpoints-20261202/DEE-MC-baseline-lambda0.zip), [model reference](https://github.com/thdwpfl/dee-mc/releases/tag/maf-checkpoints-20261202)
 
    개별 알고리즘에 따른 데이터 및 모델 세팅이 필요합니다. 데이터와 모델은 각각 data와 model 폴더를 생성하여 다음과 같은 구조로 설정합니다.
 
@@ -323,10 +323,10 @@ MAF의 원활한 구동을 위해서는 특정 버전의 패키지들이 필요�
                 ㄴbaseline.th
                 ㄴFilter_model.th
               ㄴdeemc
-                ㄴlambda0
+                ㄴlambda0 # λ_dee=0 model
                   ㄴmodel_001.pt
                   ㄴmodel_002.pt
-                ㄴmf_model.pt
-                ㄴmodel_001.pt
+                ㄴmf_model.pt # λ_dee=0.5 model
+                ㄴmodel_001.pt 
                 ㄴmodel_002.pt
         ```
